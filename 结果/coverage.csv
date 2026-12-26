@@ -1,0 +1,4 @@
+coverage,n,yes,no,fp,fn
+zero,1042,124,918,6,114
+partial,4032,2213,1819,656,418
+complete,389,365,24,24,1

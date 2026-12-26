@@ -8,7 +8,7 @@ from time import perf_counter
 
 HERE = Path(__file__).resolve().parent
 STEPS = ("prepare.py", "verify.py", "eda.py", "encode.py", "train.py",
-         "analysis.py", "scorecard.py", "hierarchy.py")
+         "analysis.py", "scorecard.py", "hierarchy.py", "experiments.py")
 
 
 def main():
