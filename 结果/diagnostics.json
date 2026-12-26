@@ -1,0 +1,52 @@
+{
+  "multi_groups": 86,
+  "multi_n": 203,
+  "different_groups": 37,
+  "different_n": 91,
+  "same_prediction": 25,
+  "correct": 49,
+  "qe_train": {
+    "count": 3448,
+    "over": 1774,
+    "later": 850,
+    "max_a": 2563,
+    "max_q": 98
+  },
+  "qe_test": {
+    "count": 308,
+    "over": 193,
+    "later": 85,
+    "max_a": 1671,
+    "max_q": 83
+  },
+  "qn_train": {
+    "count": 10000,
+    "over": 1,
+    "later": 0,
+    "max_a": 539,
+    "max_q": 46
+  },
+  "qn_test": {
+    "count": 5463,
+    "over": 0,
+    "later": 0,
+    "max_a": 240,
+    "max_q": 37
+  },
+  "delta_interval": [
+    -0.02860274078430444,
+    0.14402215911395494
+  ],
+  "tf2_cue": {
+    "gain": 70,
+    "loss": 57
+  },
+  "mini_cue": {
+    "gain": 25,
+    "loss": 20
+  },
+  "cue_improved": {
+    "gain": 17,
+    "loss": 19
+  }
+}

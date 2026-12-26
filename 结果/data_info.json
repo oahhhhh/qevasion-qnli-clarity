@@ -1,0 +1,51 @@
+{
+  "qe_annotation": {
+    "train_evasion_counts": {
+      "Explicit": 1052,
+      "General": 386,
+      "Partial/half-answer": 79,
+      "Dodging": 706,
+      "Implicit": 488,
+      "Deflection": 381,
+      "Declining to answer": 145,
+      "Claims ignorance": 119,
+      "Clarification": 92
+    },
+    "train_fine_to_clarity": {
+      "Explicit": "Clear Reply",
+      "General": "Ambivalent Reply",
+      "Partial/half-answer": "Ambivalent Reply",
+      "Dodging": "Ambivalent Reply",
+      "Implicit": "Ambivalent Reply",
+      "Deflection": "Ambivalent Reply",
+      "Declining to answer": "Clear Non-Reply",
+      "Claims ignorance": "Clear Non-Reply",
+      "Clarification": "Clear Non-Reply"
+    },
+    "test_fine_max_identical_votes": {
+      "2": 150,
+      "3": 125,
+      "1": 33
+    },
+    "test_clarity_max_identical_votes": {
+      "3": 224,
+      "2": 82,
+      "1": 2
+    },
+    "test_clarity_votes_matching_gold": {
+      "3": 224,
+      "2": 82,
+      "1": 2
+    }
+  },
+  "sampling_qnli": {
+    "seed": 42,
+    "target_rows": 10000,
+    "question_groups_shared_before": 2,
+    "train_groups_containing_shared_candidate": 11,
+    "excluded_train_groups": 13,
+    "excluded_train_rows": 26,
+    "selected_train_groups": 4996,
+    "selected_train_rows": 10000
+  }
+}

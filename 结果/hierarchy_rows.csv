@@ -1,0 +1,309 @@
+id,gold,direct,hard,sum,strategy,has_vote,Clear Reply,Ambivalent Reply,Clear Non-Reply
+qe_test_000000,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.1082103723428717,0.7067380247916795,0.18505160286544886
+qe_test_000001,Ambivalent Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.19128006011797838,0.7590296017433295,0.04969033813869231
+qe_test_000002,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.10856045613173325,0.8380074362981397,0.05343210757012694
+qe_test_000003,Ambivalent Reply,Clear Reply,Clear Non-Reply,Ambivalent Reply,Claims ignorance,True,0.17387165194329537,0.46413735135644835,0.36199099670025625
+qe_test_000004,Ambivalent Reply,Ambivalent Reply,Clear Non-Reply,Ambivalent Reply,Claims ignorance,True,0.18547074461852173,0.5157522770951292,0.29877697828634897
+qe_test_000005,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.20113232643038695,0.7278483167010955,0.07101935686851739
+qe_test_000006,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.07641426238391573,0.6873163666617792,0.23626937095430509
+qe_test_000007,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.07925521699551087,0.7809804338080447,0.1397643491964444
+qe_test_000008,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.11155800238410019,0.8583752894295449,0.030066708186354995
+qe_test_000009,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.14617495165702543,0.8138257148557473,0.03999933348722712
+qe_test_000010,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.059082385698238524,0.7777267745848113,0.16319083971695017
+qe_test_000011,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Partial/half-answer,False,0.040209810406658796,0.8967971882966581,0.06299300129668314
+qe_test_000012,Ambivalent Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.3616484394553514,0.6047435133838333,0.033608047160815606
+qe_test_000013,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.03459308801458579,0.8887613084969643,0.0766456034884498
+qe_test_000014,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,False,0.16222466962805485,0.7731003025686999,0.06467502780324536
+qe_test_000015,Clear Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.1733080613592806,0.7353854520619627,0.09130648657875656
+qe_test_000016,Ambivalent Reply,Clear Non-Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.18287329111598916,0.4828089931060657,0.334317715777945
+qe_test_000017,Ambivalent Reply,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Declining to answer,True,0.029660946269521937,0.43291055459256345,0.5374284991379146
+qe_test_000018,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.1352631298439219,0.7242540545575346,0.14048281559854353
+qe_test_000019,Ambivalent Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.36444141545427783,0.5948803591833766,0.04067822536234565
+qe_test_000020,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.08488119771182176,0.6830711925877921,0.23204760970038626
+qe_test_000021,Clear Reply,Clear Reply,Clear Reply,Clear Reply,Explicit,True,0.6675601634094578,0.33030872082870283,0.0021311157618393688
+qe_test_000022,Ambivalent Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.23056313374975293,0.6250251870036598,0.14441167924658727
+qe_test_000023,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.04886154067564849,0.857484659304915,0.09365380001943657
+qe_test_000024,Ambivalent Reply,Clear Reply,Clear Reply,Clear Reply,Explicit,True,0.5176003705152806,0.46141665581517877,0.020982973669540696
+qe_test_000025,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,False,0.17056041755972948,0.7877251494623847,0.041714432977886004
+qe_test_000026,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.1037059094714978,0.8756518180810192,0.02064227244748304
+qe_test_000027,Ambivalent Reply,Clear Non-Reply,Clear Non-Reply,Ambivalent Reply,Declining to answer,True,0.023414943725898665,0.5313316759036761,0.44525338037042517
+qe_test_000028,Ambivalent Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.44997012707753303,0.5345641943078523,0.015465678614614679
+qe_test_000029,Clear Non-Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.12617143835721537,0.685734182446468,0.18809437919631644
+qe_test_000030,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.08321639608474096,0.7362137263753533,0.18056987753990572
+qe_test_000031,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.08555339390173955,0.8285583264194961,0.08588827967876429
+qe_test_000032,Clear Non-Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.3354745680763999,0.5725914467876496,0.09193398513595061
+qe_test_000033,Ambivalent Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.1745129844171995,0.6910900329880841,0.1343969825947165
+qe_test_000034,Ambivalent Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.23175791486788155,0.710987255759295,0.05725482937282338
+qe_test_000035,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.11946469016545826,0.7827106366155876,0.09782467321895405
+qe_test_000036,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.1166055501210618,0.6489380623716292,0.23445638750730913
+qe_test_000037,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.14541262161238835,0.7034606485093551,0.1511267298782565
+qe_test_000038,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.09624735877586006,0.7224231590096952,0.1813294822144447
+qe_test_000039,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Partial/half-answer,True,0.08155456568262318,0.8965451841202128,0.021900250197164017
+qe_test_000040,Ambivalent Reply,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Claims ignorance,True,0.060742171081470314,0.4260229496506101,0.5132348792679197
+qe_test_000041,Ambivalent Reply,Clear Non-Reply,Ambivalent Reply,Ambivalent Reply,Partial/half-answer,True,0.07495294860258474,0.6382224011903712,0.2868246502070442
+qe_test_000042,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.08747153745699077,0.8582435773742343,0.05428488516877511
+qe_test_000043,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.09285172164681664,0.7314382927539909,0.1757099855991926
+qe_test_000044,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.16613353685886656,0.6794916973932421,0.15437476574789133
+qe_test_000045,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.0747516865539381,0.7856908978961629,0.13955741554989906
+qe_test_000046,Clear Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Partial/half-answer,True,0.15161736151639524,0.8045553633803267,0.04382727510327806
+qe_test_000047,Ambivalent Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,General,False,0.24130593069712716,0.7080018889433995,0.05069218035947332
+qe_test_000048,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.10792297478397574,0.7355826277444031,0.15649439747162114
+qe_test_000049,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Declining to answer,True,0.05040496717559635,0.4304124590568269,0.5191825737675769
+qe_test_000050,Ambivalent Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,False,0.2914123795616455,0.5558273848519159,0.1527602355864387
+qe_test_000051,Clear Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.3954492337787018,0.517863021170287,0.08668774505101128
+qe_test_000052,Ambivalent Reply,Clear Reply,Clear Reply,Clear Reply,Explicit,True,0.5997696069256517,0.3269524968012206,0.07327789627312771
+qe_test_000053,Ambivalent Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.296589476118223,0.449618599822207,0.2537919240595701
+qe_test_000054,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Partial/half-answer,True,0.014929148974339541,0.680510521511286,0.3045603295143744
+qe_test_000055,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.13633214567938456,0.7065306779210685,0.15713717639954694
+qe_test_000056,Clear Non-Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.17768504252176098,0.6607182122431725,0.16159674523506656
+qe_test_000057,Ambivalent Reply,Ambivalent Reply,Clear Non-Reply,Ambivalent Reply,Claims ignorance,True,0.013482393699712448,0.5088466997399311,0.47767090656035643
+qe_test_000058,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.14684737247649832,0.8112993636477777,0.04185326387572398
+qe_test_000059,Ambivalent Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Deflection,False,0.2781315234240176,0.7067920757549788,0.015076400821003581
+qe_test_000060,Clear Reply,Clear Non-Reply,Clear Non-Reply,Ambivalent Reply,Declining to answer,True,0.18320069271020098,0.45540452205492016,0.36139478523487895
+qe_test_000061,Clear Reply,Clear Reply,Clear Reply,Clear Reply,Explicit,True,0.6738992551512946,0.21681747674813853,0.10928326810056682
+qe_test_000062,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.10209605379981379,0.8587619366201229,0.03914200958006323
+qe_test_000063,Clear Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.4330064668448402,0.5359825484488722,0.031010984706287582
+qe_test_000064,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,False,0.10520924777359948,0.6182010881513895,0.27658966407501095
+qe_test_000065,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.11901639307089465,0.7697783274180082,0.11120527951109707
+qe_test_000066,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.13175185660290617,0.6352723456566538,0.23297579774044003
+qe_test_000067,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.08687257253535666,0.837290113723719,0.07583731374092437
+qe_test_000068,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.18679636911965802,0.7967018502538179,0.01650178062652405
+qe_test_000069,Clear Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.40355945811365784,0.5550647355621436,0.041375806324198634
+qe_test_000070,Clear Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.2822305215376779,0.6139173847637716,0.10385209369855057
+qe_test_000071,Clear Non-Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Partial/half-answer,True,0.09224911827676033,0.6495809704112245,0.25816991131201517
+qe_test_000072,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Clarification,True,0.07436369174247996,0.2094198872473304,0.7162164210101896
+qe_test_000073,Clear Reply,Ambivalent Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.25297160808704705,0.6723838644531658,0.0746445274597872
+qe_test_000074,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.09395035380672924,0.8586429559317104,0.04740669026156037
+qe_test_000075,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.13161682169801203,0.7073073029805923,0.16107587532139575
+qe_test_000076,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.07994432128576534,0.6978142007926983,0.22224147792153626
+qe_test_000077,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,False,0.08877764845792444,0.8130617954355428,0.09816055610653264
+qe_test_000078,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.1281938283517741,0.7880516245340818,0.0837545471141441
+qe_test_000079,Ambivalent Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,False,0.2334011460618997,0.6788330565252712,0.08776579741282918
+qe_test_000080,Clear Reply,Clear Reply,Clear Reply,Clear Reply,Explicit,True,0.7062969626898902,0.28662756340153833,0.007075473908571292
+qe_test_000081,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,False,0.12212646309502226,0.6948649681838069,0.1830085687211708
+qe_test_000082,Ambivalent Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.20903203485164795,0.7615263911888119,0.02944157395954014
+qe_test_000083,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.06836194702540813,0.7545883400799719,0.17704971289462018
+qe_test_000084,Clear Non-Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.24560142070384985,0.6505931417591375,0.10380543753701264
+qe_test_000085,Ambivalent Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.12723445669536185,0.8530224824652499,0.019743060839388135
+qe_test_000086,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.06849616566573119,0.8905140251217649,0.040989809212503975
+qe_test_000087,Clear Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.2689958102279251,0.7094672195465489,0.021536970225525823
+qe_test_000088,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Ambivalent Reply,Claims ignorance,True,0.04247768694802236,0.5783846951761896,0.379137617875788
+qe_test_000089,Clear Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.36367247357959215,0.6160082192332582,0.020319307187149617
+qe_test_000090,Clear Reply,Clear Non-Reply,Clear Non-Reply,Ambivalent Reply,Claims ignorance,True,0.07831174516665136,0.5865368565034376,0.33515139832991114
+qe_test_000091,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.08317488548458744,0.8357398971676807,0.08108521734773168
+qe_test_000092,Ambivalent Reply,Clear Non-Reply,Clear Non-Reply,Ambivalent Reply,Declining to answer,True,0.11600279249068289,0.5367411220682944,0.3472560854410225
+qe_test_000093,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.06462490060684639,0.8701956499428993,0.06517944945025435
+qe_test_000094,Clear Non-Reply,Clear Reply,Clear Reply,Clear Reply,Explicit,True,0.44474134096382356,0.3284780597474244,0.22678059928875202
+qe_test_000095,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Partial/half-answer,True,0.04968745619584976,0.8753121629704761,0.07500038083367415
+qe_test_000096,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.11631876961755858,0.8504778838885634,0.033203346493878017
+qe_test_000097,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Partial/half-answer,True,0.049396269037705345,0.8710108722861072,0.07959285867618758
+qe_test_000098,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,False,0.0884840833954256,0.7354633577950734,0.176052558809501
+qe_test_000099,Ambivalent Reply,Clear Non-Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.04410654895288847,0.5162072692123192,0.43968618183479236
+qe_test_000100,Ambivalent Reply,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Claims ignorance,True,0.06668871289977306,0.4587997482384229,0.47451153886180397
+qe_test_000101,Clear Reply,Clear Reply,Clear Reply,Clear Reply,Explicit,True,0.5343257071422777,0.4589367362405689,0.006737556617153521
+qe_test_000102,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.07850831204929648,0.8820242608459807,0.03946742710472277
+qe_test_000103,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.14892351885718405,0.5940935490387333,0.2569829321040827
+qe_test_000104,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.041443337658450756,0.920221480908567,0.03833518143298213
+qe_test_000105,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.09183473125873384,0.8896661676723084,0.018499101068957666
+qe_test_000106,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.14137418388087297,0.7767576743977044,0.08186814172142265
+qe_test_000107,Ambivalent Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.15096076599971645,0.7897455701921726,0.05929366380811092
+qe_test_000108,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Claims ignorance,True,0.00935707449551907,0.36427792841140694,0.626364997093074
+qe_test_000109,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,False,0.1376641877481818,0.6486937877238063,0.21364202452801198
+qe_test_000110,Ambivalent Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.2910801295242278,0.6876515634923509,0.021268306983421168
+qe_test_000111,Ambivalent Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.20365317575079225,0.6929738450640117,0.10337297918519604
+qe_test_000112,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.14847391046435834,0.6392525264517528,0.2122735630838887
+qe_test_000113,Clear Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.2155648664105005,0.7486711389502183,0.0357639946392811
+qe_test_000114,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.10756868301641569,0.7924621585186248,0.09996915846495946
+qe_test_000115,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.03531440917585479,0.8934522156056693,0.07123337521847595
+qe_test_000116,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.035768850028677,0.9143333915820102,0.04989775838931282
+qe_test_000117,Clear Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.309729162846191,0.5106198412428399,0.1796509959109692
+qe_test_000118,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.18643465805043688,0.7690625756273899,0.0445027663221733
+qe_test_000119,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.07804054112964767,0.7729444516429059,0.14901500722744648
+qe_test_000120,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.09027151852420558,0.874967786044038,0.034760695431756375
+qe_test_000121,Clear Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.3424460960529842,0.4628951307517157,0.19465877319530023
+qe_test_000122,Clear Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.36202808698284106,0.6058781414968571,0.032093771520301774
+qe_test_000123,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.06016894428139011,0.8648063073252384,0.0750247483933715
+qe_test_000124,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.08644745217330937,0.8630372291053834,0.050515318721307156
+qe_test_000125,Clear Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.3719060758852093,0.5931285451356979,0.03496537897909273
+qe_test_000126,Ambivalent Reply,Clear Reply,Clear Non-Reply,Ambivalent Reply,Declining to answer,True,0.12687372272819616,0.4676139373279655,0.40551233994383834
+qe_test_000127,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.11072501254099203,0.8696384181944528,0.019636569264555225
+qe_test_000128,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.07933089574680342,0.683691985918658,0.23697711833453872
+qe_test_000129,Ambivalent Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Deflection,False,0.10450827881914201,0.6753172514224901,0.22017446975836794
+qe_test_000130,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.05144557650820815,0.6029095061316498,0.345644917360142
+qe_test_000131,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,False,0.07264353783284294,0.8261543818358624,0.10120208033129478
+qe_test_000132,Ambivalent Reply,Clear Non-Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.10775484025119966,0.6048512158858221,0.28739394386297823
+qe_test_000133,Clear Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.17422737624338874,0.7427452108751569,0.08302741288145458
+qe_test_000134,Ambivalent Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.2579884631376889,0.697166460338546,0.04484507652376505
+qe_test_000135,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,False,0.1904895804090807,0.6419208485409541,0.16758957104996508
+qe_test_000136,Ambivalent Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.3711599971114211,0.6033872951926309,0.025452707695948013
+qe_test_000137,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.0750416486638392,0.8169724942025437,0.10798585713361725
+qe_test_000138,Ambivalent Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,False,0.31259743185831923,0.6480837459819033,0.03931882215977733
+qe_test_000139,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.15538128273409094,0.7304537435604879,0.11416497370542124
+qe_test_000140,Ambivalent Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.4263435335581745,0.5656032828995388,0.008053183542286742
+qe_test_000141,Clear Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.2970329895430933,0.641708792039177,0.06125821841772981
+qe_test_000142,Ambivalent Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.16600173321029454,0.7263665193246853,0.10763174746501987
+qe_test_000143,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.1426334827746614,0.7732551422732635,0.08411137495207517
+qe_test_000144,Clear Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.18249692812386173,0.7062132162251988,0.1112898556509396
+qe_test_000145,Clear Reply,Ambivalent Reply,Clear Non-Reply,Ambivalent Reply,Claims ignorance,False,0.13500521836206522,0.5323262881213856,0.3326684935165491
+qe_test_000146,Clear Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.2209943718441319,0.7491769886682453,0.029828639487622682
+qe_test_000147,Clear Reply,Clear Non-Reply,Clear Reply,Clear Non-Reply,Explicit,True,0.31515758231761754,0.2751192826389244,0.4097231350434581
+qe_test_000148,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.06007660090777731,0.8432048625002837,0.09671853659193898
+qe_test_000149,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.10022408083270821,0.8231208981931138,0.07665502097417803
+qe_test_000150,Clear Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.17774720739930364,0.6311118427164757,0.19114094988422078
+qe_test_000151,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.09656379746542351,0.7147654178421426,0.188670784692434
+qe_test_000152,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.10044497249471389,0.8293487576935393,0.07020626981174691
+qe_test_000153,Ambivalent Reply,Clear Non-Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.06382725683080756,0.7022510404266726,0.2339217027425198
+qe_test_000154,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.05057802080813675,0.6224565016746872,0.326965477517176
+qe_test_000155,Ambivalent Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.16675129804908326,0.7421551955123371,0.09109350643857973
+qe_test_000156,Ambivalent Reply,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Clarification,True,0.009353305525545171,0.1558028799202188,0.8348438145542361
+qe_test_000157,Ambivalent Reply,Clear Non-Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.12994678072404242,0.53454470013724,0.3355085191387175
+qe_test_000158,Clear Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.27549249897307176,0.6744777052715231,0.05002979575540509
+qe_test_000159,Ambivalent Reply,Clear Non-Reply,Ambivalent Reply,Ambivalent Reply,General,False,0.07792375196688557,0.4976086092832954,0.4244676387498189
+qe_test_000160,Ambivalent Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.3106989355924331,0.6675137026117708,0.021787361795796108
+qe_test_000161,Ambivalent Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.3940504857396185,0.5403052303682285,0.0656442838921528
+qe_test_000162,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,False,0.1349391866395247,0.8053614873454781,0.059699326014997306
+qe_test_000163,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.0936034045282208,0.8345987066018462,0.07179788886993299
+qe_test_000164,Clear Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.40900658794872047,0.5798467279988602,0.011146684052419219
+qe_test_000165,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.22822069778280582,0.7347050711559663,0.03707423106122793
+qe_test_000166,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.1274567517701208,0.7958060888762584,0.07673715935362073
+qe_test_000167,Ambivalent Reply,Ambivalent Reply,Clear Non-Reply,Ambivalent Reply,Declining to answer,True,0.07210704699290539,0.50631305192662,0.4215799010804746
+qe_test_000168,Ambivalent Reply,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Declining to answer,True,0.028014252291399505,0.25200867064466453,0.719977077063936
+qe_test_000169,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.11808934094187878,0.8359145316737745,0.04599612738434695
+qe_test_000170,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.038060731469319084,0.8829910170159834,0.07894825151469753
+qe_test_000171,Clear Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.2133600337104986,0.7188429936106924,0.06779697267880903
+qe_test_000172,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.05716641429840487,0.8702805777137004,0.07255300798789477
+qe_test_000173,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.042409173284023764,0.8863325591862314,0.07125826752974475
+qe_test_000174,Clear Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Partial/half-answer,True,0.1200331108459351,0.8110353271447579,0.06893156200930707
+qe_test_000175,Ambivalent Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.1751316272506666,0.6397619481513259,0.18510642459800739
+qe_test_000176,Ambivalent Reply,Clear Non-Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.09844972169586867,0.6618824063142051,0.23966787198992617
+qe_test_000177,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.053736987206486266,0.8926112082895953,0.0536518045039185
+qe_test_000178,Ambivalent Reply,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Declining to answer,True,0.05953904956524694,0.3703994816360537,0.5700614687986992
+qe_test_000179,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Partial/half-answer,True,0.15135417729276673,0.7342662340975674,0.11437958860966585
+qe_test_000180,Ambivalent Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.44883687950715384,0.516045661267504,0.035117459225342304
+qe_test_000181,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.077465268819993,0.8413905652778111,0.08114416590219604
+qe_test_000182,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,False,0.08063132665913247,0.8734640035741673,0.0459046697667002
+qe_test_000183,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Claims ignorance,True,0.036247189504687354,0.3612550072347993,0.6024978032605132
+qe_test_000184,Clear Reply,Clear Reply,Clear Reply,Clear Reply,Explicit,True,0.5952160867360438,0.27356967529333914,0.13121423797061704
+qe_test_000185,Ambivalent Reply,Clear Non-Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.0493657535562299,0.6406126934137073,0.3100215530300628
+qe_test_000186,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Declining to answer,True,0.02074627638791105,0.21833219724624386,0.7609215263658451
+qe_test_000187,Ambivalent Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.23195557918656828,0.7594550587510133,0.00858936206241836
+qe_test_000188,Clear Non-Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.4693566562777501,0.48575984829945473,0.044883495422795024
+qe_test_000189,Ambivalent Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.19755432647869728,0.7060786013388328,0.09636707218246984
+qe_test_000190,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.041365968192020056,0.6499217082798269,0.30871232352815314
+qe_test_000191,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.18226902779086035,0.805339410201003,0.012391562008136773
+qe_test_000192,Ambivalent Reply,Clear Non-Reply,Clear Non-Reply,Ambivalent Reply,Declining to answer,True,0.11346471351403463,0.45856811356661836,0.4279671729193471
+qe_test_000193,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.05656815675175198,0.7423212393530538,0.2011106038951942
+qe_test_000194,Ambivalent Reply,Ambivalent Reply,Clear Non-Reply,Ambivalent Reply,Declining to answer,True,0.02010509273643356,0.6803493419914091,0.2995455652721573
+qe_test_000195,Ambivalent Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.36986632893489824,0.6070910523259193,0.02304261873918263
+qe_test_000196,Ambivalent Reply,Clear Reply,Clear Reply,Clear Reply,Explicit,True,0.49951898772395964,0.47707964750552595,0.023401364770514396
+qe_test_000197,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.1621448127926755,0.8235718798292703,0.014283307378054335
+qe_test_000198,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.20016812068432652,0.7871174100126775,0.012714469302995985
+qe_test_000199,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.12545767717397868,0.8239214319658658,0.050620890860155705
+qe_test_000200,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.13001317619872998,0.8435823711218584,0.026404452679411473
+qe_test_000201,Ambivalent Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.3516056821963972,0.6125185093587449,0.03587580844485796
+qe_test_000202,Ambivalent Reply,Clear Non-Reply,Ambivalent Reply,Ambivalent Reply,Partial/half-answer,False,0.048601263280261875,0.685607945017882,0.2657907917018561
+qe_test_000203,Ambivalent Reply,Clear Non-Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.06012561292218209,0.7223232768752867,0.21755111020253107
+qe_test_000204,Ambivalent Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.39411134046255214,0.5595972928544231,0.04629136668302482
+qe_test_000205,Ambivalent Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.21358152058897273,0.7413069230591754,0.04511155635185164
+qe_test_000206,Ambivalent Reply,Clear Non-Reply,Ambivalent Reply,Clear Non-Reply,Dodging,True,0.1711104436570209,0.4120497750462504,0.4168397812967287
+qe_test_000207,Ambivalent Reply,Clear Non-Reply,Ambivalent Reply,Ambivalent Reply,Partial/half-answer,True,0.10849553139620008,0.5875862696423874,0.30391819896141264
+qe_test_000208,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.08645214365957136,0.7957970995162639,0.11775075682416491
+qe_test_000209,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,False,0.13130736388299605,0.6023111622318842,0.2663814738851198
+qe_test_000210,Ambivalent Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.2249108864723704,0.6996501071014445,0.07543900642618523
+qe_test_000211,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.053131244182765866,0.8744813809104328,0.07238737490680128
+qe_test_000212,Ambivalent Reply,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Claims ignorance,True,0.14051684627274566,0.3030214357566841,0.5564617179705702
+qe_test_000213,Ambivalent Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Implicit,False,0.25658514269689175,0.731017278377214,0.012397578925894345
+qe_test_000214,Ambivalent Reply,Clear Non-Reply,Clear Non-Reply,Ambivalent Reply,Claims ignorance,True,0.06749264083834296,0.4665091196707121,0.46599823949094504
+qe_test_000215,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.04480093897833016,0.9008023802588176,0.054396680762852145
+qe_test_000216,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.07529149973949999,0.8768565125507977,0.04785198770970229
+qe_test_000217,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.10292580224794647,0.6188816605295305,0.278192537222523
+qe_test_000218,Ambivalent Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.15076790662493275,0.6502891024713351,0.19894299090373208
+qe_test_000219,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.11411216675064857,0.8034581388869761,0.0824296943623752
+qe_test_000220,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.0628848324179227,0.6935113787054453,0.2436037888766319
+qe_test_000221,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Partial/half-answer,True,0.09379337459924678,0.7425992419363149,0.1636073834644383
+qe_test_000222,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.10621761386001133,0.7042284005312657,0.1895539856087231
+qe_test_000223,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.05710771103091763,0.8387548562321404,0.1041374327369418
+qe_test_000224,Clear Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.4344273855954466,0.49503483413092625,0.07053778027362735
+qe_test_000225,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.18245705339439805,0.7178525330291512,0.09969041357645061
+qe_test_000226,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Partial/half-answer,True,0.054026859307413716,0.8581458819741548,0.08782725871843147
+qe_test_000227,Ambivalent Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.2006255830079391,0.6615866138648407,0.13778780312722017
+qe_test_000228,Ambivalent Reply,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Claims ignorance,True,0.051714518491667236,0.2794045406529322,0.6688809408554005
+qe_test_000229,Clear Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.2451764486970891,0.7181508106230284,0.036672740679882444
+qe_test_000230,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.15411253269376013,0.7712870982313772,0.07460036907486255
+qe_test_000231,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.1133350821111924,0.8231359658938382,0.0635289519949695
+qe_test_000232,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.04341475072592202,0.8927440169823218,0.06384123229175635
+qe_test_000233,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.10415164838456487,0.8487777329626993,0.04707061865273602
+qe_test_000234,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,False,0.1636429926142504,0.6757688743132708,0.16058813307247866
+qe_test_000235,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.16029450916107493,0.6382659917031659,0.20143949913575923
+qe_test_000236,Clear Reply,Clear Non-Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.10076537449171707,0.6290036697957874,0.27023095571249545
+qe_test_000237,Clear Non-Reply,Ambivalent Reply,Clear Non-Reply,Clear Non-Reply,Clarification,True,0.016477833535095392,0.2728219359634541,0.7107002305014506
+qe_test_000238,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,False,0.06344946726679125,0.80798480019987,0.12856573253333892
+qe_test_000239,Clear Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.21112637449545638,0.6935673450985346,0.09530628040600894
+qe_test_000240,Clear Non-Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.07558681192565006,0.7437593370401478,0.180653851034202
+qe_test_000241,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.13767371741536927,0.794235484165642,0.0680907984189888
+qe_test_000242,Clear Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.3065569241845362,0.5588894091559915,0.13455366665947205
+qe_test_000243,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Partial/half-answer,True,0.0562424535186102,0.7548358446781893,0.1889217018032004
+qe_test_000244,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.03993430788769219,0.8595262590500088,0.10053943306229915
+qe_test_000245,Ambivalent Reply,Clear Reply,Clear Reply,Clear Reply,Explicit,True,0.5931899946090166,0.3954158882347658,0.011394117156217565
+qe_test_000246,Ambivalent Reply,Ambivalent Reply,Clear Non-Reply,Ambivalent Reply,Clarification,True,0.018500775414823905,0.5166151330048969,0.4648840915802792
+qe_test_000247,Clear Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.38855942685967293,0.43855407299848526,0.17288650014184176
+qe_test_000248,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.09389555960761266,0.7513292870507897,0.15477515334159764
+qe_test_000249,Clear Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.3517404320623477,0.5927158820712349,0.055543685866417544
+qe_test_000250,Clear Reply,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Claims ignorance,True,0.027798023787845655,0.0771353069888077,0.8950666692233467
+qe_test_000251,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Partial/half-answer,False,0.12811278876673254,0.7420639821303341,0.12982322910293326
+qe_test_000252,Clear Reply,Clear Reply,Clear Reply,Clear Reply,Explicit,True,0.5454990128385148,0.4282370748727128,0.02626391228877235
+qe_test_000253,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.09936842779805782,0.8670512460159379,0.033580326186004546
+qe_test_000254,Ambivalent Reply,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Clarification,True,0.024958891094749455,0.31562963067089966,0.6594114782343508
+qe_test_000255,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.0719456178256166,0.9140400431806827,0.014014338993700857
+qe_test_000256,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.0612853553389022,0.8973273611792052,0.041387283481892675
+qe_test_000257,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.08401821792621879,0.8949790349396298,0.02100274713415129
+qe_test_000258,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Declining to answer,True,0.021928565574215932,0.2277772013297439,0.75029423309604
+qe_test_000259,Clear Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.36681636930182,0.6204727596508908,0.012710871047289147
+qe_test_000260,Clear Reply,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Declining to answer,True,0.11097228970897507,0.13794802640144252,0.7510796838895825
+qe_test_000261,Ambivalent Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Partial/half-answer,False,0.15737347010657007,0.7769480113337228,0.06567851855970706
+qe_test_000262,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.027424832524428795,0.9241669426241512,0.048408224851420094
+qe_test_000263,Clear Non-Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Partial/half-answer,True,0.1722534789047106,0.6701681865990747,0.1575783344962148
+qe_test_000264,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Declining to answer,True,0.053430397851178375,0.4232284181215648,0.5233411840272568
+qe_test_000265,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Declining to answer,True,0.04062488516981681,0.18723623009741575,0.7721388847327675
+qe_test_000266,Ambivalent Reply,Ambivalent Reply,Clear Non-Reply,Ambivalent Reply,Claims ignorance,True,0.07657377483707696,0.6254869307541043,0.2979392944088187
+qe_test_000267,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.02021145268736573,0.8227683201523065,0.15702022716032757
+qe_test_000268,Clear Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.22962855071487778,0.5944103892185469,0.17596106006657533
+qe_test_000269,Ambivalent Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.1958537087408002,0.6684565436737575,0.13568974758544236
+qe_test_000270,Ambivalent Reply,Clear Reply,Clear Reply,Clear Reply,Explicit,False,0.535128194201891,0.45396216064857314,0.010909645149536008
+qe_test_000271,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Partial/half-answer,True,0.05212354303154813,0.845172289715605,0.10270416725284695
+qe_test_000272,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.12334309983862775,0.8178994710697377,0.05875742909163477
+qe_test_000273,Ambivalent Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.43752355604821863,0.5528247964025026,0.009651647549278764
+qe_test_000274,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.07799224283160257,0.7840581513861424,0.13794960578225504
+qe_test_000275,Ambivalent Reply,Ambivalent Reply,Clear Non-Reply,Ambivalent Reply,Declining to answer,True,0.04646018987317488,0.5554099059374193,0.3981299041894059
+qe_test_000276,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.07236128710328103,0.8387466300033181,0.08889208289340086
+qe_test_000277,Clear Non-Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.1455480673055859,0.780028072458976,0.07442386023543801
+qe_test_000278,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.10726497630575489,0.8833536396490669,0.009381384045178078
+qe_test_000279,Ambivalent Reply,Clear Non-Reply,Clear Non-Reply,Ambivalent Reply,Declining to answer,True,0.06656432121458211,0.48486316899697507,0.4485725097884428
+qe_test_000280,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.06502089150922073,0.8299369860443517,0.10504212244642752
+qe_test_000281,Ambivalent Reply,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Claims ignorance,True,0.12853482072316513,0.2494510257150439,0.6220141535617909
+qe_test_000282,Clear Reply,Clear Reply,Clear Reply,Clear Reply,Explicit,True,0.44612706853912726,0.4168621204658157,0.1370108109950571
+qe_test_000283,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.060832007831967995,0.7054199052634207,0.2337480869046114
+qe_test_000284,Ambivalent Reply,Clear Non-Reply,Ambivalent Reply,Ambivalent Reply,Implicit,False,0.13064462127116672,0.5526152456376087,0.3167401330912246
+qe_test_000285,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Claims ignorance,True,0.09597047925802674,0.1593073549012857,0.7447221658406877
+qe_test_000286,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.062496262322635596,0.7335894232134329,0.20391431446393155
+qe_test_000287,Ambivalent Reply,Clear Reply,Clear Non-Reply,Ambivalent Reply,Claims ignorance,True,0.17860056795958895,0.4358964064274821,0.3855030256129289
+qe_test_000288,Clear Non-Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.2134610484609289,0.7272494218084857,0.059289529730585204
+qe_test_000289,Ambivalent Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Implicit,False,0.23644701531237652,0.7218068656194859,0.041746119068137494
+qe_test_000290,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.06795791500442823,0.7351199854560385,0.19692209953953332
+qe_test_000291,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.0596041720386965,0.8998847423991514,0.04051108556215231
+qe_test_000292,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.19003718151779433,0.7436424874139483,0.06632033106825742
+qe_test_000293,Clear Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.22271628341192418,0.7579676122704474,0.01931610431762844
+qe_test_000294,Ambivalent Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.1974776308367967,0.6203474835563461,0.1821748856068573
+qe_test_000295,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,False,0.13262446151624918,0.7417183103639264,0.12565722811982447
+qe_test_000296,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Implicit,False,0.06557620962540163,0.8177663530039929,0.11665743737060544
+qe_test_000297,Ambivalent Reply,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Clarification,True,0.06094274472796805,0.3679723892278663,0.5710848660441656
+qe_test_000298,Clear Reply,Clear Reply,Clear Reply,Ambivalent Reply,Explicit,True,0.42373183173698004,0.4744328035691441,0.10183536469387586
+qe_test_000299,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.046094866448607885,0.6102172741281341,0.34368785942325814
+qe_test_000300,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Clear Non-Reply,Clarification,True,0.020142567565546894,0.17974323021655958,0.8001142022178935
+qe_test_000301,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,True,0.08853414203117672,0.8769653187726402,0.03450053919618302
+qe_test_000302,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Deflection,False,0.10936920708422644,0.7977083439233523,0.09292244899242114
+qe_test_000303,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.04824997503798109,0.8434062185242593,0.10834380643775945
+qe_test_000304,Ambivalent Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Implicit,True,0.2531492957662611,0.7324586848807655,0.014392019352973358
+qe_test_000305,Clear Reply,Clear Reply,Ambivalent Reply,Ambivalent Reply,Partial/half-answer,True,0.13174355377030156,0.6994564501049316,0.1687999961247668
+qe_test_000306,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,General,True,0.15777086737881324,0.7904023743680625,0.05182675825312437
+qe_test_000307,Clear Reply,Ambivalent Reply,Ambivalent Reply,Ambivalent Reply,Dodging,True,0.07418011186583438,0.7193528666164938,0.2064670215176718
